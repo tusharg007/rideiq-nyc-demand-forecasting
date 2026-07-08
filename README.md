@@ -61,7 +61,6 @@ RideIQ 2.0 approaches that problem as a full data science workflow rather than a
 - [How to Run](#how-to-run)
 - [Limitations](#limitations)
 - [Future Work](#future-work)
-- [Interview Talking Points](#interview-talking-points)
 
 ---
 
@@ -144,7 +143,7 @@ That means RideIQ 2.0 can simulate allocation decisions, but it cannot claim obs
 ```mermaid
 flowchart LR
     A["Raw TLC Data"] --> B["Data Audit"]
-    B --> C["Cleaning & Anomaly Analysis"]
+    B --> C["Cleaning and Anomaly Analysis"]
     C --> D["Business EDA"]
     D --> E["Zone-Hour Feature Engineering"]
     E --> F["Baseline Forecasting"]
@@ -152,7 +151,7 @@ flowchart LR
     G --> H["Model Diagnostics"]
     H --> I["Fleet Allocation Simulation"]
     I --> J["Route Intelligence Clustering"]
-    J --> K["Streamlit Dashboard + FastAPI Service"]
+    J --> K["Streamlit Dashboard and FastAPI Service"]
 ```
 
 ### 1. Raw Data Audit
@@ -580,33 +579,3 @@ http://127.0.0.1:8000/docs
 - Add external airport, event, and weather signals
 
 ---
-
-## Interview Talking Points
-
-- **Why replace synthetic data with real TLC data?**  
-  Real TLC data makes the project materially stronger because it introduces actual reporting noise, operational anomalies, temporal structure, and geographic demand concentration.
-
-- **Why use baselines before ML?**  
-  Because honest forecasting work should prove that ML beats strong heuristics like same-hour-last-week before claiming business value.
-
-- **How was leakage avoided?**  
-  Through shifted rolling features, lag-only historical context, explicit split design, and exclusion of risky global aggregate features from ML training.
-
-- **Why choose WAPE?**  
-  Because zero-demand zone-hours are common, and WAPE is more stable and business-readable than MAPE in that setting.
-
-- **What does the model do well?**  
-  It performs best in dense, repetitive, high-volume taxi corridors where short-term and weekly demand structure is strongest.
-
-- **Where does the model fail?**  
-  It remains weaker on zero-demand and low-volume zone-hours, where small positive predictions can create unstable percentage errors.
-
-- **How does the allocation simulation connect ML to business decisions?**  
-  It turns a forecast into an operational recommendation under constrained supply, which is closer to how dispatch decisions are actually evaluated.
-
-- **Why does the API prediction endpoint require lag features?**  
-  Because the selected model is not a purely calendar-based predictor; it relies on engineered demand history as part of the forecasting signal.
-
----
-
-If you are reviewing this repository as a recruiter, interviewer, or hiring manager, the heart of the project is not just the model score. It is the full workflow: real data audit, anomaly-aware cleaning, business-question-driven EDA, leakage-safe feature design, honest baseline comparison, interpretable diagnostics, decision-layer simulation, and polished delivery surfaces.
