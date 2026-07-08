@@ -138,20 +138,30 @@ That means RideIQ 2.0 can simulate allocation decisions, but it cannot claim obs
 
 ---
 
-## Data Science Workflow
+### Data Science Workflow
 
-```mermaid
-flowchart LR
-    A["Raw TLC Data"] --> B["Data Audit"]
-    B --> C["Cleaning and Anomaly Analysis"]
-    C --> D["Business EDA"]
-    D --> E["Zone-Hour Feature Engineering"]
-    E --> F["Baseline Forecasting"]
-    F --> G["ML Forecasting"]
-    G --> H["Model Diagnostics"]
-    H --> I["Fleet Allocation Simulation"]
-    I --> J["Route Intelligence Clustering"]
-    J --> K["Streamlit Dashboard and FastAPI Service"]
+```text
+Raw TLC Data
+   ↓
+Data Audit
+   ↓
+Cleaning and Anomaly Analysis
+   ↓
+Business EDA
+   ↓
+Zone-Hour Feature Engineering
+   ↓
+Baseline Forecasting
+   ↓
+ML Forecasting
+   ↓
+Model Diagnostics
+   ↓
+Fleet Allocation Simulation
+   ↓
+Route Intelligence Clustering
+   ↓
+Streamlit Dashboard and FastAPI Service
 ```
 
 ### 1. Raw Data Audit
