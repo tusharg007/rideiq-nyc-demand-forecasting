@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.env
+
+data/raw/
+data/processed/
+*.parquet
+
+models/artifacts/*.pkl
+models/artifacts/*.pickle
+models/artifacts/*.joblib
+
+dashboard/streamlit_stdout.log
+dashboard/streamlit_stderr.log

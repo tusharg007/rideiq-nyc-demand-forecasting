@@ -1,0 +1,6 @@
+split,model_name,baseline_model_name,model_wape,baseline_wape,wape_delta_vs_baseline,model_mae,baseline_mae,selected_as_best_validation_model
+validation,random_forest_lightweight,same_hour_last_week_baseline,0.17819306153951114,0.2251246164201757,-0.046931554880664555,3.2858556628415747,4.151267110617832,True
+validation,hist_gradient_boosting,same_hour_last_week_baseline,0.18700622369507286,0.2251246164201757,-0.03811839272510284,3.4483691666009366,4.151267110617832,False
+validation,ridge_regression,same_hour_last_week_baseline,0.19772319385748846,0.2251246164201757,-0.02740142256268724,3.6459886294040342,4.151267110617832,False
+validation,poisson_regression,same_hour_last_week_baseline,1.4825114275974378,0.2251246164201757,1.2573868111772621,27.337307791405,4.151267110617832,False
+test,random_forest_lightweight,same_hour_last_week_baseline,0.1816399260129578,0.2127913746304655,-0.031151448617507682,3.2377194412937755,3.792991913746631,True

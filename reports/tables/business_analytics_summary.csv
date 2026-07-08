@@ -1,0 +1,11 @@
+metric_group,metric_name,metric_value,metric_note
+dataset,analysis_trip_count,9551326,After duplicate removal and timestamp/project-period filtering.
+dataset,valid_revenue_kpi_trip_count,9412004,Trips used for revenue and average fare KPIs.
+dataset,valid_distance_duration_kpi_trip_count,9338021,Trips used for distance and duration KPIs.
+demand,top_pickup_borough,Manhattan,Trip share: 89.56%
+demand,peak_pickup_hour,18,"Trips: 690,761"
+demand,weekend_trip_share,0.284098,Share of cleaned trips starting on Saturday or Sunday.
+demand,largest_month,Mar 2024,Month with the highest cleaned trip volume.
+routes,top_route_by_trip_count,Upper East Side South (Manhattan) -> Upper East Side North (Manhattan),"Trip count: 64,383"
+revenue,top_revenue_borough,Manhattan,Revenue share: 75.45%
+forecasting,most_variable_large_zone,Red Hook (Brooklyn),"Coefficient of variation: 1.32, trips: 1,231"

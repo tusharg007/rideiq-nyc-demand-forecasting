@@ -1,0 +1,6 @@
+check_name,value,status,detail
+train_rows,381600,info,Number of training rows in the feature table.
+validation_rows,108120,info,Number of validation rows in the feature table.
+test_rows,89040,info,Number of test rows in the feature table.
+negative_predictions_after_clipping,0,pass,All baseline predictions are clipped at zero or naturally non-negative.
+target_leakage_check,pass,pass,Baselines use only lag features or train-derived aggregate averages. No validation or test target values are used to build predictions.

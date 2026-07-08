@@ -1,0 +1,50 @@
+pickup_borough,dimension,group_value,anomaly_type,total_trips,anomaly_count,anomaly_rate
+Bronx,pickup_borough,Bronx,is_any_operational_anomaly,24959,9438,0.378140149845747
+Bronx,pickup_borough,Bronx,is_invalid_timestamp,24959,12,0.0004807884931287311
+Bronx,pickup_borough,Bronx,is_missing_passenger_count,24959,6916,0.277094434873192
+Bronx,pickup_borough,Bronx,is_outside_project_period,24959,3,0.00012019712328218278
+Bronx,pickup_borough,Bronx,is_zero_or_negative_distance,24959,3648,0.14615970191113425
+Bronx,pickup_borough,Bronx,is_zero_or_negative_fare,24959,252,0.010096558355703354
+Bronx,pickup_borough,Bronx,is_zero_or_negative_total_amount,24959,194,0.007772747305581153
+Brooklyn,pickup_borough,Brooklyn,is_any_operational_anomaly,97219,39126,0.4024521955584814
+Brooklyn,pickup_borough,Brooklyn,is_invalid_timestamp,97219,55,0.0005657330357234697
+Brooklyn,pickup_borough,Brooklyn,is_missing_passenger_count,97219,33726,0.3469074975056316
+Brooklyn,pickup_borough,Brooklyn,is_outside_project_period,97219,7,7.200238636480523e-05
+Brooklyn,pickup_borough,Brooklyn,is_zero_or_negative_distance,97219,9060,0.09319166006644791
+Brooklyn,pickup_borough,Brooklyn,is_zero_or_negative_fare,97219,1513,0.015562801509992903
+Brooklyn,pickup_borough,Brooklyn,is_zero_or_negative_total_amount,97219,1060,0.010903218506670507
+EWR,pickup_borough,EWR,is_any_operational_anomaly,954,774,0.8113207547169812
+EWR,pickup_borough,EWR,is_invalid_timestamp,954,0,0.0
+EWR,pickup_borough,EWR,is_missing_passenger_count,954,17,0.01781970649895178
+EWR,pickup_borough,EWR,is_outside_project_period,954,0,0.0
+EWR,pickup_borough,EWR,is_zero_or_negative_distance,954,760,0.7966457023060797
+EWR,pickup_borough,EWR,is_zero_or_negative_fare,954,40,0.041928721174004195
+EWR,pickup_borough,EWR,is_zero_or_negative_total_amount,954,40,0.041928721174004195
+Manhattan,pickup_borough,Manhattan,is_any_operational_anomaly,8556766,947119,0.11068656078710111
+Manhattan,pickup_borough,Manhattan,is_invalid_timestamp,8556766,1940,0.00022672117012432032
+Manhattan,pickup_borough,Manhattan,is_missing_passenger_count,8556766,786506,0.09191626836587562
+Manhattan,pickup_borough,Manhattan,is_outside_project_period,8556766,289,3.377444235357143e-05
+Manhattan,pickup_borough,Manhattan,is_zero_or_negative_distance,8556766,167438,0.019567906847049458
+Manhattan,pickup_borough,Manhattan,is_zero_or_negative_fare,8556766,115667,0.013517607002458638
+Manhattan,pickup_borough,Manhattan,is_zero_or_negative_total_amount,8556766,94350,0.011026362062489496
+Queens,pickup_borough,Queens,is_any_operational_anomaly,837886,71406,0.08522161726058199
+Queens,pickup_borough,Queens,is_invalid_timestamp,837886,364,0.00043442664037828536
+Queens,pickup_borough,Queens,is_missing_passenger_count,837886,27582,0.03291855932668645
+Queens,pickup_borough,Queens,is_outside_project_period,837886,349,0.00041652444365939995
+Queens,pickup_borough,Queens,is_zero_or_negative_distance,837886,29984,0.035785297761270624
+Queens,pickup_borough,Queens,is_zero_or_negative_fare,837886,21379,0.02551540424353671
+Queens,pickup_borough,Queens,is_zero_or_negative_total_amount,837886,20875,0.02491389043378216
+Staten Island,pickup_borough,Staten Island,is_any_operational_anomaly,234,131,0.5598290598290598
+Staten Island,pickup_borough,Staten Island,is_invalid_timestamp,234,0,0.0
+Staten Island,pickup_borough,Staten Island,is_missing_passenger_count,234,90,0.38461538461538464
+Staten Island,pickup_borough,Staten Island,is_outside_project_period,234,0,0.0
+Staten Island,pickup_borough,Staten Island,is_zero_or_negative_distance,234,45,0.19230769230769232
+Staten Island,pickup_borough,Staten Island,is_zero_or_negative_fare,234,15,0.0641025641025641
+Staten Island,pickup_borough,Staten Island,is_zero_or_negative_total_amount,234,11,0.04700854700854701
+Unknown,pickup_borough,Unknown,is_any_operational_anomaly,36760,7906,0.21507072905331884
+Unknown,pickup_borough,Unknown,is_invalid_timestamp,36760,430,0.011697497279651796
+Unknown,pickup_borough,Unknown,is_missing_passenger_count,36760,3056,0.08313384113166486
+Unknown,pickup_borough,Unknown,is_outside_project_period,36760,2,5.44069640914037e-05
+Unknown,pickup_borough,Unknown,is_zero_or_negative_distance,36760,4829,0.13136561479869424
+Unknown,pickup_borough,Unknown,is_zero_or_negative_fare,36760,730,0.01985854189336235
+Unknown,pickup_borough,Unknown,is_zero_or_negative_total_amount,36760,657,0.017872687704026117

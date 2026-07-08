@@ -1,0 +1,36 @@
+payment_type,payment_type_label,dimension,group_value,anomaly_type,total_trips,anomaly_count,anomaly_rate
+0,0 - Flex Fare / Unknown,payment_type,0 | 0 - Flex Fare / Unknown,is_any_operational_anomaly,751962,751962,1.0
+0,0 - Flex Fare / Unknown,payment_type,0 | 0 - Flex Fare / Unknown,is_invalid_timestamp,751962,438,0.0005824762421505342
+0,0 - Flex Fare / Unknown,payment_type,0 | 0 - Flex Fare / Unknown,is_missing_passenger_count,751962,751962,1.0
+0,0 - Flex Fare / Unknown,payment_type,0 | 0 - Flex Fare / Unknown,is_outside_project_period,751962,21,2.7926943116806436e-05
+0,0 - Flex Fare / Unknown,payment_type,0 | 0 - Flex Fare / Unknown,is_zero_or_negative_distance,751962,101379,0.13481931267803426
+0,0 - Flex Fare / Unknown,payment_type,0 | 0 - Flex Fare / Unknown,is_zero_or_negative_fare,751962,21509,0.028603839023780456
+0,0 - Flex Fare / Unknown,payment_type,0 | 0 - Flex Fare / Unknown,is_zero_or_negative_total_amount,751962,73,9.70793736917557e-05
+1,1 - Credit Card,payment_type,1 | 1 - Credit Card,is_any_operational_anomaly,7258158,145726,0.020077545845653952
+1,1 - Credit Card,payment_type,1 | 1 - Credit Card,is_invalid_timestamp,7258158,340,4.684384109577113e-05
+1,1 - Credit Card,payment_type,1 | 1 - Credit Card,is_missing_passenger_count,7258158,84931,0.011701453729720406
+1,1 - Credit Card,payment_type,1 | 1 - Credit Card,is_outside_project_period,7258158,511,7.040353764687956e-05
+1,1 - Credit Card,payment_type,1 | 1 - Credit Card,is_zero_or_negative_distance,7258158,61527,0.008476944150292678
+1,1 - Credit Card,payment_type,1 | 1 - Credit Card,is_zero_or_negative_fare,7258158,519,7.15057456726624e-05
+1,1 - Credit Card,payment_type,1 | 1 - Credit Card,is_zero_or_negative_total_amount,7258158,411,5.6625937324593926e-05
+2,2 - Cash,payment_type,2 | 2 - Cash,is_any_operational_anomaly,1330105,69375,0.05215753643509347
+2,2 - Cash,payment_type,2 | 2 - Cash,is_invalid_timestamp,1330105,1918,0.0014419914217298634
+2,2 - Cash,payment_type,2 | 2 - Cash,is_missing_passenger_count,1330105,17427,0.01310197315249548
+2,2 - Cash,payment_type,2 | 2 - Cash,is_outside_project_period,1330105,102,7.668567519105635e-05
+2,2 - Cash,payment_type,2 | 2 - Cash,is_zero_or_negative_distance,1330105,27009,0.020305915698384715
+2,2 - Cash,payment_type,2 | 2 - Cash,is_zero_or_negative_fare,1330105,28247,0.021236669285507534
+2,2 - Cash,payment_type,2 | 2 - Cash,is_zero_or_negative_total_amount,1330105,27735,0.020851737268862233
+3,3 - No Charge,payment_type,3 | 3 - No Charge,is_any_operational_anomaly,61966,30404,0.4906561662847368
+3,3 - No Charge,payment_type,3 | 3 - No Charge,is_invalid_timestamp,61966,61,0.0009844108059258302
+3,3 - No Charge,payment_type,3 | 3 - No Charge,is_missing_passenger_count,61966,2899,0.046783720104573476
+3,3 - No Charge,payment_type,3 | 3 - No Charge,is_outside_project_period,61966,6,9.682729238614725e-05
+3,3 - No Charge,payment_type,3 | 3 - No Charge,is_zero_or_negative_distance,61966,13558,0.21879740502856404
+3,3 - No Charge,payment_type,3 | 3 - No Charge,is_zero_or_negative_fare,61966,18697,0.30172998095729914
+3,3 - No Charge,payment_type,3 | 3 - No Charge,is_zero_or_negative_total_amount,61966,18509,0.2986960591291999
+4,4 - Dispute,payment_type,4 | 4 - Dispute,is_any_operational_anomaly,152587,78433,0.514021509040744
+4,4 - Dispute,payment_type,4 | 4 - Dispute,is_invalid_timestamp,152587,44,0.00028836008310013304
+4,4 - Dispute,payment_type,4 | 4 - Dispute,is_missing_passenger_count,152587,674,0.0044171521820338564
+4,4 - Dispute,payment_type,4 | 4 - Dispute,is_outside_project_period,152587,10,6.55363825227575e-05
+4,4 - Dispute,payment_type,4 | 4 - Dispute,is_zero_or_negative_distance,152587,12291,0.08055076775872125
+4,4 - Dispute,payment_type,4 | 4 - Dispute,is_zero_or_negative_fare,152587,70624,0.46284414792872264
+4,4 - Dispute,payment_type,4 | 4 - Dispute,is_zero_or_negative_total_amount,152587,70459,0.46176279761709715

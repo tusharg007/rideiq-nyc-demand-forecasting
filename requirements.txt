@@ -1,0 +1,13 @@
+numpy
+pandas
+pyarrow
+scikit-learn
+matplotlib
+geopandas
+jupyter
+streamlit
+plotly
+fastapi
+uvicorn
+pydantic
+joblib

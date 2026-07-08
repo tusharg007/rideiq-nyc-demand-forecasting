@@ -1,0 +1,6 @@
+check_name,value,status,detail
+train_rows,381600,info,Number of train rows used for ML fitting.
+validation_rows,108120,info,Number of validation rows used for model selection.
+test_rows,89040,info,Number of test rows used only after selecting the best validation model.
+feature_policy,pass,pass,"Global aggregate leakage-risk features were excluded from ML model training. Only leakage-safe calendar, cyclical, lag, rolling, and categorical zone features were used."
+negative_prediction_policy,0,pass,All ML predictions are clipped at zero before evaluation.

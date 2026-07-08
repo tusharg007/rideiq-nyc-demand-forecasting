@@ -1,0 +1,4 @@
+dataset,source_file,rows,columns,missing_values_total,duplicate_rows,invalid_pickup_dropoff_timestamps,trip_distance_missing_or_le_0,fare_amount_missing_or_le_0,total_amount_missing_or_le_0,passenger_count_missing_or_le_0,pu_location_id_missing,do_location_id_missing,trips_outside_jan_mar_2024,pickup_min,pickup_max,dropoff_min,dropoff_max
+yellow_tripdata_2024-01,yellow_tripdata_2024-01.parquet,2964624,19,700810,0,870,60371,38341,35920,171627,0,0,15,2002-12-31 22:59:39,2024-02-01 00:01:15,2002-12-31 23:05:41,2024-02-02 13:56:52
+yellow_tripdata_2024-02,yellow_tripdata_2024-02.parquet,3007526,19,928050,1,803,68225,41499,36518,219704,0,0,2,2008-12-31 22:52:49,2024-03-01 00:01:37,2008-12-31 23:04:09,2024-03-01 23:24:42
+yellow_tripdata_2024-03,yellow_tripdata_2024-03.parquet,3582628,19,2130950,0,1128,87168,59756,44749,466562,0,0,633,2002-12-31 22:17:10,2024-04-01 00:34:55,2002-12-31 22:42:24,2024-04-02 18:08:46

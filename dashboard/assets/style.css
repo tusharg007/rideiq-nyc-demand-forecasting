@@ -1,0 +1,140 @@
+html, body, [data-testid="stAppViewContainer"], .stApp {
+  background: #0B1020;
+  color: #F8FAFC;
+}
+
+[data-testid="stAppViewContainer"] > .main {
+  background: #0B1020;
+}
+
+.block-container {
+  max-width: 1160px;
+  padding-top: 1.5rem;
+  padding-bottom: 3rem;
+}
+
+h1, h2, h3, h4, h5, h6,
+p, li, label, span, div {
+  color: #F8FAFC;
+}
+
+p, li, [data-testid="stMarkdownContainer"] p {
+  color: #CBD5E1;
+}
+
+[data-testid="stSidebar"] {
+  background: #0F172A;
+  border-right: 1px solid #334155;
+}
+
+[data-testid="stSidebar"] * {
+  color: #F8FAFC !important;
+}
+
+[data-testid="stSidebar"] .stRadio label {
+  background: #111827;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 0.7rem 0.9rem;
+  margin-bottom: 0.45rem;
+}
+
+[data-testid="stSidebar"] .stRadio label:has(input:checked) {
+  background: #1E293B;
+  border-color: #38BDF8;
+  box-shadow: inset 0 0 0 1px #38BDF8;
+}
+
+[data-testid="stSidebar"] .stRadio input {
+  accent-color: #38BDF8;
+}
+
+.ri-page-header {
+  background: linear-gradient(135deg, #111827, #0F172A);
+  border: 1px solid #334155;
+  border-radius: 18px;
+  padding: 1.25rem 1.4rem 1.1rem 1.4rem;
+  margin-bottom: 1.35rem;
+}
+
+.ri-page-brand {
+  color: #38BDF8;
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.ri-page-subbrand {
+  color: #CBD5E1;
+  font-size: 0.98rem;
+  margin-top: 0.25rem;
+}
+
+.ri-page-title {
+  color: #F8FAFC;
+  font-size: 2rem;
+  line-height: 1.15;
+  margin: 0.8rem 0 0.4rem 0;
+}
+
+.ri-page-description {
+  color: #CBD5E1;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.ri-metric-card {
+  background: linear-gradient(135deg, #111827, #1E293B);
+  border: 1px solid #334155;
+  border-left: 4px solid #38BDF8;
+  border-radius: 16px;
+  padding: 1rem 1rem 0.95rem 1rem;
+  min-height: 124px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.45rem;
+  margin-bottom: 0.9rem;
+  overflow: visible;
+}
+
+.ri-metric-label {
+  color: #CBD5E1;
+  font-size: 0.92rem;
+  line-height: 1.35;
+  font-weight: 600;
+}
+
+.ri-metric-value {
+  color: #F8FAFC;
+  font-size: clamp(1.35rem, 1.8vw, 2rem);
+  line-height: 1.15;
+  font-weight: 800;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.ri-metric-help {
+  color: #94A3B8;
+  font-size: 0.82rem;
+  line-height: 1.35;
+}
+
+[data-testid="stDataFrame"], [data-testid="stTable"] {
+  border: 1px solid #334155;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+[data-testid="stAlertContainer"] {
+  border-radius: 12px;
+}
+
+[data-testid="stExpander"] details {
+  background: #111827;
+  border: 1px solid #334155;
+  border-radius: 12px;
+}

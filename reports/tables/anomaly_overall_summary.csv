@@ -1,0 +1,8 @@
+dimension,group_value,anomaly_type,total_trips,anomaly_count,anomaly_rate
+overall,all_trips,is_zero_or_negative_distance,9554778,215764,0.022581791015971277
+overall,all_trips,is_zero_or_negative_fare,9554778,139596,0.01461007257311473
+overall,all_trips,is_zero_or_negative_total_amount,9554778,117187,0.012264753822642452
+overall,all_trips,is_invalid_timestamp,9554778,2801,0.00029315176134913864
+overall,all_trips,is_outside_project_period,9554778,650,6.802879145910036e-05
+overall,all_trips,is_missing_passenger_count,9554778,857893,0.08978680614034151
+overall,all_trips,is_any_operational_anomaly,9554778,1075900,0.11260334881668627

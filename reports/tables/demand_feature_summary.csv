@@ -1,0 +1,16 @@
+check_name,value,status,detail
+unique_zones,265,pass,Unique pickup zones represented in the feature table.
+hourly_coverage_rows,578760,pass,Expected complete zone-hour grid rows: 578760.
+datetime_min,2024-01-01 00:00:00,pass,Earliest hourly timestamp in the feature table.
+datetime_max,2024-03-31 23:00:00,pass,Latest hourly timestamp in the feature table.
+duplicate_zone_hour_rows,0,pass,Duplicate rows at the zone-hour grain should not exist.
+pickup_count_missing,0,pass,Target column must never be missing.
+zero_demand_rows,337915,pass,Zero-demand zone-hours should exist in the complete grid.
+lag_1h_pickup_count_unexpected_missing,0,pass,Missing lag values should only appear at the start of each zone time series.
+lag_2h_pickup_count_unexpected_missing,0,pass,Missing lag values should only appear at the start of each zone time series.
+lag_3h_pickup_count_unexpected_missing,0,pass,Missing lag values should only appear at the start of each zone time series.
+lag_24h_pickup_count_unexpected_missing,0,pass,Missing lag values should only appear at the start of each zone time series.
+lag_168h_pickup_count_unexpected_missing,0,pass,Missing lag values should only appear at the start of each zone time series.
+split_test_rows,89040,info,Number of feature rows assigned to this split.
+split_train_rows,381600,info,Number of feature rows assigned to this split.
+split_validation_rows,108120,info,Number of feature rows assigned to this split.
